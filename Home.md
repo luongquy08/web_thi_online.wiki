@@ -1,8 +1,8 @@
 Welcome to the web_thi_online wiki!
-MÔN CÔNG NGHỆ PHẦN MỀM
+- MÔN CÔNG NGHỆ PHẦN MỀM
 
-Nhóm: Skeeters
-Team Leader: Lương Văn Quý
+- Nhóm: Skeeters
+- Team Leader: Lương Văn Quý
 
  CHỨC NĂNG CHƯƠNG TRÌNH 
 
